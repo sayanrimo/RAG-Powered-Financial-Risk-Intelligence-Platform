@@ -1,0 +1,15 @@
+streamlit
+ollama
+langchain
+langchain-community
+langchain-ollama
+faiss-cpu
+pypdf
+cryptography  # <-- Add this line
+yfinance
+pandas
+numpy
+plotly
+scikit-learn
+spacy
+textblob
